@@ -1,0 +1,104 @@
+{
+  "basics": {
+    "name": "Seunghyeon Moon",
+    "label": "AI Researcher",
+    "image": "",
+    "email": "huptential@naver.com",
+    "phone": "",
+    "summary": "AI researcher with experience in undergraduate research. Incoming M.S./Ph.D. student in AI.",
+    "location": {
+      "address": "",
+      "postalCode": "",
+      "city": "",
+      "countryCode": "KR",
+      "region": "South Korea"
+    },
+    "profiles": [
+      {
+        "network": "GitHub",
+        "username": "lunash0",
+        "url": "https://github.com/lunash0"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "[Lab/University Name]",
+      "position": "Undergraduate Research Intern",
+      "location": "South Korea",
+      "startDate": "[Start Date]",
+      "endDate": "[End Date]",
+      "summary": "Conducted research on [brief description].",
+      "highlights": ["[Key achievement 1]", "[Key achievement 2]"]
+    }
+  ],
+  "education": [
+    {
+      "institution": "[Your University Name]",
+      "location": "South Korea",
+      "area": "Artificial Intelligence",
+      "studyType": "B.S.",
+      "startDate": "[Start Year]",
+      "endDate": "[End Year]",
+      "score": "",
+      "courses": [],
+      "highlights": ["AI major, Undergraduate Research Intern"]
+    },
+    {
+      "institution": "[Graduate School Name]",
+      "location": "South Korea",
+      "area": "Artificial Intelligence",
+      "studyType": "M.S./Ph.D. (Incoming)",
+      "startDate": "2026",
+      "endDate": "Present",
+      "score": "",
+      "courses": [],
+      "highlights": ["Research focus: [Your Research Focus]"]
+    }
+  ],
+  "skills": [
+    {
+      "name": "Programming",
+      "level": "",
+      "icon": "fa-solid fa-code",
+      "keywords": [
+        "Python",
+        "PyTorch",
+        "[Add more]"
+      ]
+    },
+    {
+      "name": "Research Areas",
+      "level": "",
+      "icon": "fa-solid fa-flask",
+      "keywords": [
+        "Machine Learning",
+        "Deep Learning",
+        "[Add more]"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "language": "Korean",
+      "fluency": "Native speaker",
+      "icon": ""
+    },
+    {
+      "language": "English",
+      "fluency": "[Your level]",
+      "icon": ""
+    }
+  ],
+  "interests": [
+    {
+      "name": "AI Research",
+      "icon": "fa-solid fa-brain",
+      "keywords": [
+        "Machine Learning",
+        "Deep Learning",
+        "[Your specific interests]"
+      ]
+    }
+  ]
+}

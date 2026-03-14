@@ -1,0 +1,64 @@
+cv:
+  name: Seunghyeon Moon
+  label: AI Researcher
+  email: huptential@naver.com
+  location: South Korea
+  image: ""
+  summary: AI researcher with experience in undergraduate research. Incoming M.S./Ph.D. student in AI.
+
+  social_networks:
+    - network: GitHub
+      username: lunash0
+
+  sections:
+    Education:
+      - institution: "[Your University Name]"
+        location: South Korea
+        area: Artificial Intelligence
+        studyType: B.S.
+        start_date: "[Start Year]"
+        end_date: "[End Year]"
+        highlights:
+          - "AI major, Undergraduate Research Intern at [Lab Name]"
+
+      - institution: "[Graduate School Name]"
+        location: South Korea
+        area: Artificial Intelligence
+        studyType: M.S./Ph.D. (Incoming)
+        start_date: 2026
+        end_date: Present
+        highlights:
+          - "Research focus: [Your Research Focus]"
+
+    Experience:
+      - company: "[Lab/University Name]"
+        position: Undergraduate Research Intern
+        location: South Korea
+        start_date: "[Start Year]"
+        end_date: "[End Year]"
+        summary: "Conducted research on [brief description of research topics]."
+        highlights:
+          - "[Key achievement or project 1]"
+          - "[Key achievement or project 2]"
+
+    Skills:
+      - name: Programming
+        level: ""
+        icon: fa-solid fa-code
+        keywords: "Python, PyTorch, [Add your skills]"
+
+      - name: Research Areas
+        level: ""
+        icon: fa-solid fa-flask
+        keywords: "Machine Learning, Deep Learning, [Add your areas]"
+
+    Languages:
+      - name: Korean
+        summary: "Native speaker"
+      - name: English
+        summary: "[Your level]"
+
+    Interests:
+      - name: AI Research
+        icon: fa-solid fa-brain
+        keywords: "Machine Learning, Deep Learning, [Your specific interests]"
