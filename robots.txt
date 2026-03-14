@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://lunash0.github.io/sitemap.xml
